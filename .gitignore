@@ -1,60 +1,55 @@
-
 # Python
-.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Models and embeddings
-models/
-*.gguf
+# Virtual environments
+.venv/
+venv/
+env/
 
-# Local vector database
-data/qdrant/
-
-# Secrets
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
-
-# Local environments
 .streamlit/secrets.toml
 
-# Python
-.venv/
-__pycache__/
-*.pyc
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Models and embeddings
+# Local models and caches
 models/
-*.gguf
+ollama/
+.cache/
+hf_cache/
 
-# Local vector database
+# Local vector stores and generated indexes
+qdrant_storage/
+storage/
+vector_db/
+chroma/
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Review local data before publishing
+data/private/
+data/raw/
+corpus/private/
+
+# Local Qdrant database
 data/qdrant/
-
-# Secrets
-.env
-.env.*
-!.env.example
-
-# Local environments
-.streamlit/secrets.toml
-
-# Python
-.venv/
-__pycache__/
-*.pyc
-
-# Models and embeddings
-models/
-*.gguf
-
-# Local vector database
-data/qdrant/
-
-# Secrets
-.env
-.env.*
-!.env.example
-
-# Local environments
-.streamlit/secrets.toml
