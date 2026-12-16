@@ -1,0 +1,60 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Models and embeddings
+models/
+*.gguf
+
+# Local vector database
+data/qdrant/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local environments
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Models and embeddings
+models/
+*.gguf
+
+# Local vector database
+data/qdrant/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local environments
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Models and embeddings
+models/
+*.gguf
+
+# Local vector database
+data/qdrant/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local environments
+.streamlit/secrets.toml
